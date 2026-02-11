@@ -1,0 +1,140 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;}
+
+    body{
+        background-color: rgb(63, 62, 62);
+    }
+
+    .navbar{
+        text-align: center;
+       display: flex;
+       justify-content: space-between;
+       position: fixed;
+       top: 0px;
+       left: 0px;
+       right: 0px;
+       padding: 15px 40px
+
+    }
+
+    .navbar ul{
+
+        display: flex;
+        list-style: none;
+        gap: 40px;
+        
+
+    }
+    .navbar li a{
+        text-decoration: none;
+        color: rgb(181, 170, 155);
+
+    
+    }
+    .navbar li a:hover{
+        color: rgb(97, 96, 96);
+
+    }
+    /* Hero */
+    .hero{
+        display: flex;
+        padding: 60px 40px;
+        justify-content: space-between;
+        align-items: center;
+        
+    }
+    .hero h1{
+        color: rgb(233, 230, 230);
+    }
+    .hero p{
+        color: rgb(196, 195, 195);
+        margin-top: ;
+    }
+    .btn1{
+        background-color: darkgray;
+        border: 1px solid darkgray;
+    }
+    .btn1 a{
+        text-decoration: none;
+        color: #000;
+    }
+    .btn1 a:hover{
+        color: white;
+    }
+    /* Section 1 */
+    .abt{
+        text-align: center;
+        color: white;
+
+    }
+    .abt1{
+        display: flex;
+        gap: 50px;
+        padding: 60px 40px;
+
+    }
+    .abt2{
+        border: 5px solid rgb(183, 156, 183);
+        border-radius: 8px;
+        width: 200%;
+    }
+    .abt3{
+        border: 5px solid rgb(79, 79, 196);
+        border-radius: 8px;
+        width: 200%;
+
+    }
+    /* Section 2 */
+    .sect{
+        color: white;
+        text-align: center;
+        padding: 60px 40px;
+       
+        
+    }
+    .sect p{
+        width: 1000px;
+        padding-left: 500px;
+    }
+
+    /* last section */
+
+    .inp {
+    justify-self: center;
+    padding: 20px;
+    max-width: 400px;
+}
+.inp input {
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 100%;
+    padding: 10px;
+
+
+}
+.inp textarea{
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #a4c6cf;
+    width: 100%;
+    padding: 10px;
+
+
+}
+.inp button{
+    width: 40%;
+    cursor: pointer;
+    padding: 10px;
+    margin-left: 60%;  
+    background-color: darkgray;  
+    border: none;
+    border-radius: 8px;
+
+}
+.inp button:hover{
+    background-color: aliceblue;
+}
